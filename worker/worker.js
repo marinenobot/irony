@@ -1,7 +1,6 @@
 const ORACLE_BASE = 'https://wosoracle.com/api/v1/players/';
 const ALLOWED_ORIGINS = [
-  'https://submarineride.live',
-  'https://www.submarineride.live'
+  'https://marinenobot.github.io'
 ];
 const CACHE_SECONDS = 6 * 60 * 60;
 
