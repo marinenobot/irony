@@ -139,7 +139,7 @@
   },
   "180176172": {
    "name": "༺夏野菜༻",
-   "avatar": "https://wosoracle.com/avatars/f1ba9011a351bb925908ddcc8c809880.png"
+   "avatar": "https://wosoracle.com/avatars/a34ed2e3041c1931208429097322d5ef.png"
   },
   "181216069": {
    "name": "ウイルソンズ",
@@ -158,7 +158,7 @@
    "avatar": "https://wosoracle.com/avatars/4c961331c5eeab1ee4265d6e19cd7948.png"
   },
   "189074867": {
-   "name": "ツルピカ夏野菜軍団Aチーム",
+   "name": "ツルピカ軍団Aチーム",
    "avatar": "https://wosoracle.com/assets/wos/preset_avatars/1047.png"
   },
   "191384324": {
@@ -174,7 +174,7 @@
    "avatar": "https://wosoracle.com/avatars/0389a6035daea0a81a0d73a1a1c47364.png"
   },
   "202061434": {
-   "name": "ツルピカ夏野菜軍団Bチーム",
+   "name": "ツルピカ軍団Bチーム",
    "avatar": "https://wosoracle.com/assets/wos/preset_avatars/1049.png"
   },
   "204235846": {
@@ -353,10 +353,6 @@
    "name": "mon",
    "avatar": "https://wosoracle.com/avatars/119ba07748430fa3e69c47620994614e.png"
   },
-  "607755468": {
-   "name": "ｷｭｳﾘ",
-   "avatar": "https://wosoracle.com/avatars/eb99d4ac35ff386ea47ae5cc402b7b8a.png"
-  },
   "681049732": {
    "name": "Submarine",
    "avatar": "https://wosoracle.com/avatars/f093f6f1b73de71bf39876b8c1c19b1d.png"
@@ -382,8 +378,8 @@
    "avatar": "https://wosoracle.com/avatars/9d002acac90bd76c2a1e9d7529af33fa.png"
   },
   "844114206": {
-   "name": "ﾐﾆﾄﾏﾄ",
-   "avatar": "https://wosoracle.com/avatars/fa51b286058e1d9706c87a76374e0d24.png"
+   "name": "一富士ニ鷹三夏野菜",
+   "avatar": "https://wosoracle.com/avatars/d108b16cdb90e521e377da19cb9e661e.png"
   }
  }
 }
